@@ -1,6 +1,18 @@
 # Wildmason Homebrew Tap
 
-Homebrew formulae for Wildmason command-line tools.
+Homebrew formulae for Wildmason command-line tools, and casks for Wildmason
+macOS apps.
+
+## better-tab (cask)
+
+```sh
+brew install --cask wildmason/tap/better-tab
+```
+
+Better Tab is a Windows-style Alt+Tab window switcher for macOS 26 and later:
+one list of windows in most-recently-used order. Update it with
+`brew upgrade --cask better-tab`. `brew uninstall --cask better-tab` also
+removes its login item; add `--zap` to remove its settings too.
 
 ## safe-bundle
 
