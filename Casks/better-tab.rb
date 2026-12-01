@@ -2,8 +2,7 @@ cask "better-tab" do
   version "0.1.1"
   sha256 "4740131f9448c6618344144e1e9917c41742b6c07c6bcc861dafa0fae2ab3825"
 
-  url "https://downloads.wildmason.dev/better-tab/better-tab-#{version}-universal.zip",
-      verified: "downloads.wildmason.dev/better-tab/"
+  url "https://downloads.wildmason.dev/better-tab/better-tab-#{version}-universal.zip"
   name "Better Tab"
   desc "Windows-style Alt+Tab window switcher"
   homepage "https://github.com/wildmason/better-tab"
