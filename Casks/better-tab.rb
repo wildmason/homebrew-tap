@@ -1,6 +1,6 @@
 cask "better-tab" do
-  version "0.1.1"
-  sha256 "4740131f9448c6618344144e1e9917c41742b6c07c6bcc861dafa0fae2ab3825"
+  version "0.1.2"
+  sha256 "003feb7bf8980d2733c7451a31f7d342b976b1fcc24220800e91d9926500f361"
 
   url "https://downloads.wildmason.dev/better-tab/better-tab-#{version}-universal.zip"
   name "Better Tab"
@@ -8,9 +8,13 @@ cask "better-tab" do
   homepage "https://github.com/wildmason/better-tab"
 
   livecheck do
-    skip "No version index; new versions ship through this cask"
+    url "https://downloads.wildmason.dev/better-tab/appcast.xml"
+    strategy :sparkle do |items|
+      items.find { |item| item.channel.nil? }&.short_version
+    end
   end
 
+  auto_updates true
   depends_on macos: :tahoe
 
   app "Better Tab.app"
