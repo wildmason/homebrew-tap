@@ -1,6 +1,6 @@
 cask "better-tab" do
-  version "0.1.7"
-  sha256 "3a4eef33bf5ab45488418560808a712c130d2ddc38bc5a28f18d9deaa4fbde5b"
+  version "0.1.9"
+  sha256 "bcb751cd98da89fd8825ab7a2478b1d487cf2c3cfde7987335fafe5d04306cb2"
 
   url "https://downloads.wildmason.dev/better-tab/better-tab-#{version}-universal.zip"
   name "Better Tab"
