@@ -14,6 +14,27 @@ one list of windows in most-recently-used order. Update it with
 `brew upgrade --cask better-tab`. `brew uninstall --cask better-tab` also
 removes its login item; add `--zap` to remove its settings too.
 
+## better-bindings (cask)
+
+```sh
+brew install --cask wildmason/tap/better-bindings
+```
+
+Better Bindings makes macOS 26 and later answer to Windows keyboard shortcuts,
+with rules of your own. It needs the Accessibility permission. The app updates
+itself. `brew uninstall --cask better-bindings` also removes its login item;
+add `--zap` to remove its settings too.
+
+## better-notes (cask)
+
+```sh
+brew install --cask wildmason/tap/better-notes
+```
+
+Better Notes is a text editor for macOS 26 and later, modelled on Windows
+Notepad. The app updates itself. `brew uninstall --zap --cask better-notes`
+also removes its settings and any unsaved text.
+
 ## safe-bundle
 
 ```sh
