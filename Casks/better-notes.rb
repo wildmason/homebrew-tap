@@ -1,6 +1,6 @@
 cask "better-notes" do
-  version "0.1.0"
-  sha256 "9f87525937fe3bb0b0a6a9a845f9907d9d1a91c37e245a3dabea816c42f82dc0"
+  version "0.1.1"
+  sha256 "faa6bbca0e9cd4a2e04f1a6f80069448705d6131d351090875ea8e5f61b453eb"
 
   url "https://downloads.wildmason.dev/better-notes/better-notes-#{version}-universal.zip"
   name "Better Notes"
