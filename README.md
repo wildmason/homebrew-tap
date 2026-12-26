@@ -35,6 +35,17 @@ Better Notes is a text editor for macOS 26 and later, modelled on Windows
 Notepad. The app updates itself. `brew uninstall --zap --cask better-notes`
 also removes its settings and any unsaved text.
 
+## better-control-center (cask)
+
+```sh
+brew install --cask wildmason/tap/better-control-center
+```
+
+Better Control Center is one window that installs, updates and opens Better Tab,
+Better Notes, Better Bindings and Better Explorer, on macOS 26 and later. The
+app updates itself. `brew uninstall --zap --cask better-control-center` also
+removes its settings. The apps that it installed stay.
+
 ## safe-bundle
 
 ```sh
